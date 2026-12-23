@@ -2,11 +2,68 @@
 ---
 
 
+@ARTICLE{koc2026graphteacher,
+  bibtex_show={true},
+  selected={true},
+  author={Koç, Emirhan and Aras, Arda Can and Alikaşifoğlu, Tuna and Koç, Aykut},
+  journal={IEEE Transactions on Artificial Intelligence},
+  title={GraphTeacher: Transductive Fine-Tuning of Encoders Through Graph Neural Networks},
+  year={2026},
+  volume={7},
+  number={5},
+  pages={2811-2825},
+  preview={graphteacher_preview.svg},
+  code={https://github.com/koc-lab/graph-teacher},
+  abstract={We present GraphTeacher for fine-tuning transformer encoders by leveraging graph neural networks (GNNs) to effectively train models when fully labeled training data is unavailable. When different percentages of labeled training data exist, we study popular transformer models, DistilBERT, RoBERTa, and BERT. The proposed approach uses the underlying graph structure of a corpus by allowing the transformer encoders to incorporate GNNs into the fine-tuning process. Using latent patterns and correlations identified in unlabeled data, our method aims to enhance the model's adaptability to scarcely labeled data scenarios. Moreover, our approach excels in conducting single-instance inference, a capability not inherently possessed by models with a transductive (semi-supervised) training stage. GraphTeacher not only processes the unlabeled data effectively, as in transductive methods, but also offers an inductive inference setup for test samples. Experiments on diverse datasets and various GNN architectures show that integrating GNNs significantly enhances transformer encoders' robustness and generalization capabilities, in particular under sparsely labeled training conditions. GraphTeacher demonstrates a noteworthy improvement, achieving up to a 10% increase in performance on the GLUE benchmark dataset compared with the baselines.},
+  doi={10.1109/TAI.2025.3627514}}
+
+@article{koc2026scarce,
+  bibtex_show={true},
+  selected={true},
+  author={Koç, Emirhan and Ekiz, Yunus Emre and Koç, Aykut},
+  journal={IEEE Transactions on Signal and Information Processing over Networks},
+  title={scARCE: Graph Enhanced Transformer Encoder for scRNA-seq},
+  year={2026},
+  note={Under review, second round},
+  preview={scarce_preview.svg},
+  abstract={Building on our graph-enhanced transformer line of work for single-cell annotation, scARCE couples a pretrained transformer encoder with a graph neural network over cell-cell and gene-gene relationships derived from scRNA-seq expression profiles. The graph-augmented representations are designed to improve robustness and annotation accuracy on sparse, high-dimensional single-cell data, extending the scGraPhT framework to broader single-cell representation learning tasks.}}
+
+@INPROCEEDINGS{simsek2025epigraphnet,
+  bibtex_show={true},
+  author={Şimşek, Ecem and Koç, Emirhan and Koç, Aykut},
+  booktitle={Proc. 33rd Signal Processing and Communications Applications Conference (SIU)},
+  title={EpiGraphNet: Epilepsy Recognition Architecture with Graph-Based EEG Analysis},
+  year={2025},
+  pages={1-4},
+  preview={epigraphnet_preview.svg},
+  abstract={EpiGraphNet models multi-channel EEG recordings as graphs, with electrodes as nodes and functional connectivity as edges, to capture the spatial relationships relevant to epileptic activity. A graph neural network is combined with EEG feature extraction to recognize epilepsy-related patterns, aiming to improve on channel-independent baselines for EEG-based epilepsy recognition.}}
+
+@INPROCEEDINGS{koc2025basiclevel,
+  bibtex_show={true},
+  author={Koç, Emirhan and Şanlı, İ. and Şimşek, E. and Özekin, H. and Koç, Aykut},
+  booktitle={Proc. 33rd Signal Processing and Communications Applications Conference (SIU)},
+  title={Automatic Detection of Basic Level Categories},
+  year={2025},
+  pages={1-4},
+  preview={basic_level_preview.svg},
+  abstract={Basic-level categories (BLCs) are the most inclusive level at which a concrete mental image of an entire category can be formed, and are useful for word sense disambiguation, image search, and retrieval. This work detects BLCs from word embeddings, including Gaussian word embeddings (W2G) and representations from transformer-based language models such as BERT and GPT-2, outperforming prior approaches in both accuracy and practicality.}}
+
+@INPROCEEDINGS{guney2021adaptive,
+  bibtex_show={true},
+  author={Güney, O. B. and Koç, Emirhan and Aksoy, C. and Çatak, Y. and Arslan, Ş. S. and Özkan, H.},
+  booktitle={2021 29th Signal Processing and Communications Applications Conference (SIU)},
+  title={Adaptive Boosting of DNN Ensembles for Brain-Computer Interface Spellers},
+  year={2021},
+  pages={1-4},
+  abstract={This paper proposes an adaptive boosting strategy for ensembles of deep neural networks applied to brain-computer interface (BCI) spellers, aiming to improve character recognition accuracy and robustness over individual DNN classifiers.},
+  doi={10.1109/SIU53274.2021.9477841}}
+
 @article{koc2025scgraph,
   bibtex_show={true},
-  author={Koç, Emirhan, and others.},
-  journal={IEEE Transactions on Signal and Information Processing over Networks}, 
-  title={scGraPhT: Merging Transformers and Graph Neural Networks for Single-Cell Annotation}, 
+  selected={true},
+  author={Koç, Emirhan and Kulkul, E. and Kaynar, G. and Acar, M. and Çukur, T. and Koç, Aykut},
+  journal={IEEE Transactions on Signal and Information Processing over Networks},
+  title={scGraPhT: Merging Transformers and Graph Neural Networks for Single-Cell Annotation},
   year={2025},
   abstract={Single-cell RNA sequencing (scRNA-seq) is a powerful technique for understanding cellular heterogeneity. However, the high dimensionality and sparsity of scRNA-seq data pose significant challenges for accurate cell type annotation. In this paper, we introduce scGraPhT, a novel framework that combines the strengths of transformers and graph neural networks (GNNs) to enhance single-cell annotation. The proposed method constructs a graph representation of single-cell data, where nodes represent cells and edges capture relationships based on gene expression similarity. A transformer-based architecture is then employed to learn rich representations of these graphs, enabling effective cell type classification. Experimental results demonstrate that scGraPhT outperforms existing methods in terms of accuracy and robustness across various datasets. Our approach provides a promising direction for improving single-cell analysis through advanced graph-based techniques.},
   volume={11},
