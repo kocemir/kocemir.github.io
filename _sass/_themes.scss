@@ -10,8 +10,8 @@
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #{$black-color};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purple-color};
-  --global-hover-color: #{$purple-color};
+  --global-theme-color: #{$lab-teal};
+  --global-hover-color: #{$lab-teal-dark};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-dark};
   --global-footer-text-color: #{$grey-color-light};
@@ -20,6 +20,10 @@
   --global-divider-color: rgba(0, 0, 0, 0.1);
   --global-card-bg-color: #{$white-color};
   --global-highlight-color: #{$red-color-dark};
+  --global-node-color-1: #{$lab-teal};
+  --global-node-color-2: #{$helix-cyan};
+  --global-node-color-3: #{$helix-magenta};
+  --global-grid-line-color: rgba(13, 148, 136, 0.08);
   --global-back-to-top-bg-color: rgba(
     #{color.channel($black-color, "red", $space: rgb)},
     #{color.channel($black-color, "green", $space: rgb)},
@@ -78,19 +82,23 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #{$grey-color-dark};
+  --global-bg-color: #{$void-bg};
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$grey-color-light};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$cyan-color};
-  --global-hover-color: #{$cyan-color};
-  --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-light};
-  --global-footer-text-color: #{$grey-color-dark};
-  --global-footer-link-color: #{$black-color};
+  --global-theme-color: #{$terminal-green};
+  --global-hover-color: #{$helix-cyan};
+  --global-hover-text-color: #{$void-bg};
+  --global-footer-bg-color: #{$void-card};
+  --global-footer-text-color: #{$grey-color-light};
+  --global-footer-link-color: #{$terminal-green};
   --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{$grey-900};
+  --global-divider-color: #1c2a28;
+  --global-card-bg-color: #{$void-card};
+  --global-node-color-1: #{$terminal-green};
+  --global-node-color-2: #{$helix-cyan};
+  --global-node-color-3: #{$helix-magenta};
+  --global-grid-line-color: rgba(57, 255, 158, 0.07);
   --global-back-to-top-bg-color: rgba(
     #{color.channel($white-color, "red", $space: rgb)},
     #{color.channel($white-color, "green", $space: rgb)},

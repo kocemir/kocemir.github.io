@@ -6,6 +6,9 @@ body {
   padding-bottom: 70px;
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
+  background-image: radial-gradient(var(--global-grid-line-color) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-attachment: fixed;
 
   h1,
   h2,

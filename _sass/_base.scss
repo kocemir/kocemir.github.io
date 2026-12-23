@@ -132,6 +132,86 @@ blockquote {
   }
 }
 
+// Hacker / bio-network accents
+
+.navbar-brand.title {
+  .cursor {
+    display: inline-block;
+    margin-left: 2px;
+    width: 0.5em;
+    background-color: var(--global-theme-color);
+    animation: cursor-blink 1.1s steps(2, start) infinite;
+  }
+}
+
+@keyframes cursor-blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+.section-prompt::before {
+  content: "$ ";
+  font-family: $mono-font-family;
+  color: var(--global-theme-color);
+  font-weight: normal;
+}
+
+.cv {
+  .card {
+    .card-title.section-prompt::before {
+      content: "> ";
+    }
+  }
+}
+
+html[data-theme="dark"] {
+  .cv .card,
+  .card,
+  .projects .card {
+    transition: box-shadow 0.2s ease-in-out, border-color 0.2s ease-in-out;
+  }
+
+  .cv .card:hover,
+  .projects .card:hover {
+    border-color: var(--global-theme-color);
+    box-shadow: 0 0 12px rgba(57, 255, 158, 0.15);
+  }
+}
+
+// Network graph canvas (hero background)
+
+.post-header.network-bg-wrap {
+  position: relative;
+  overflow: hidden;
+  min-height: 220px;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  .post-title,
+  .desc {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+canvas.network-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.55;
+}
+
+html[data-theme="dark"] canvas.network-canvas {
+  opacity: 0.8;
+}
+
 // Checklist
 
 ul.task-list {

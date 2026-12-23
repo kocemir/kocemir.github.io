@@ -32,10 +32,22 @@ $grey-900: #212529;
 $white-color: #ffffff !default;
 $black-color: #000000 !default;
 
+// Bio / network accent palette
+$lab-teal: #0d9488 !default; // light-mode accent — biotech/lab
+$lab-teal-dark: #0f766e !default;
+$terminal-green: #39ff9e !default; // dark-mode accent — hacker terminal green
+$helix-cyan: #22d3ee !default; // secondary network-node color
+$helix-magenta: #c084fc !default; // tertiary network-node color
+$void-bg: #080c10 !default; // dark-mode near-black background
+$void-card: #0f1720 !default; // dark-mode card background
+
 // Theme colors
 
-$code-bg-color-light: rgba($purple-color, 0.05);
-$code-bg-color-dark: #2c3237 !default;
+$code-bg-color-light: rgba($lab-teal, 0.08);
+$code-bg-color-dark: #0f1a17 !default;
+
+// Monospace "terminal" accent font
+$mono-font-family: "JetBrains Mono", "Space Mono", "SFMono-Regular", Consolas, Menlo, monospace !default;
 
 // Font awesome location
 $fa-font-path: "../webfonts";
